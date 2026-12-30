@@ -1,0 +1,17 @@
+TASCHENHANDY 0.31 (Fabric, Minecraft 26.3) - noch nicht kompiliert oder getestet
+
+JAR BAUEN: Ordner inkl. .github in ein GitHub-Repository hochladen > Actions > "JAR bauen" >
+Artifacts "taschenhandy-jar". Mit Fabric API in den mods-Ordner.
+
+ANMELDEN: Handy > Konto > E-Mail und Passwort von der Website. Adden geht im Spiel (Kontakte) und auf der Website.
+Anrufe laufen vorerst nur ueber die Website.
+config/taschenhandy-web.json enthaelt deinen Anmeldeschluessel: nicht weitergeben.
+videos.sql: einmal in Supabase ausfuehren, sonst gehen geteilte Aufnahmen nicht.
+
+spiele.sql: einmal in Supabase ausfuehren (nach gruppen.sql), sonst geht Uno nicht.
+
+0.30: update.sql einmal in Supabase ausfuehren.
+
+ANRUFE: anrufe.sql einmal ausfuehren. Braucht Edge oder Chrome und ein Mikrofon. Nur bestaetigte Kontakte.
+Die Verbindung geht direkt von PC zu PC (der andere kann die IP sehen); ohne TURN-Server klappt sie nicht in jedem Netz.
+FaceTime: im Anruf auf FaceTime, gesendet wird der Bildausschnitt im Rahmen. Qualitaet unter Einstellungen.
